@@ -1,0 +1,11 @@
+openai-whisper
+librosa
+noisereduce
+pydub
+spacy
+transformers
+torch>=2.2.0
+gtts
+numpy
+scipy
+soundfile
